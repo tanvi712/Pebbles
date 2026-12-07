@@ -311,3 +311,48 @@ button {
 .shop-now:hover {
   background-color: #444;
 }
+
+.product-details {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.product-details img {
+  width: 350px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-details h1 {
+  margin-bottom: 15px;
+}
+
+.product-details p {
+  margin: 20px 0;
+}
+
+.product-details {
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: -15px;
+  right: -15px;
+  background: #222;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

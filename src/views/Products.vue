@@ -1,7 +1,9 @@
 <script setup>
+import ProductDetails from "../views/ProductDetails.vue";
 import { useCartStore } from "../stores/cart";
+import { useRouter } from "vue-router";
+const router = useRouter();
 const cartStore = useCartStore();
-cartStore.items = [];
 const products = [
   {
     id: 1,
@@ -40,6 +42,11 @@ const products = [
         <h3>{{ product.name }}</h3>
         <p>₹{{ product.price }}</p>
         <button @click="cartStore.addToCart(product)">Add to Cart</button>
+        <p>
+          <button @click="router.push(`/products/${product.id}`)">
+            View Details
+          </button>
+        </p>
       </div>
     </div>
   </div>
