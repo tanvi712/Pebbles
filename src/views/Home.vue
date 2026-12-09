@@ -1,4 +1,8 @@
 
+<script setup>
+import WhyChoosePebbles from "../components/WhyChoosePebbles.vue";
+</script>
+
 <template>
   <div class="home">
     <h1>Welcome to Pebbles</h1>
@@ -31,4 +35,6 @@
       </div>
     </section>
   </div>
+
+  <WhyChoosePebbles />
 </template>
